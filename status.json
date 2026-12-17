@@ -1,0 +1,87 @@
+{
+  "projeto": "BitNet Cupom",
+  "titulo": "Jornada até o MVP",
+  "atualizado_em": "2026-12-17",
+  "fases": [
+    {
+      "id": "analise",
+      "titulo": "Análise",
+      "status": "concluido",
+      "resumo": "Escopo, regras, fluxos e protótipos do MVP consolidados para validação.",
+      "itens": [
+        { "titulo": "Escopo, requisitos e regras de negócio", "status": "concluido" },
+        { "titulo": "Fluxos, modelagem e mapa de telas", "status": "concluido" },
+        { "titulo": "Protótipos do cliente e do painel administrativo", "status": "concluido" },
+        { "titulo": "Relatório e apresentação para o provedor", "status": "concluido" }
+      ]
+    },
+    {
+      "id": "demo",
+      "titulo": "Demo",
+      "status": "em_andamento",
+      "resumo": "Regras do clube e operação financeira já funcionam em ambiente de demonstração, ainda sem as interfaces finais.",
+      "itens": [
+        { "titulo": "Acesso do cliente, campanhas, cupons e lojas por QR", "status": "concluido" },
+        { "titulo": "Saldo, depósitos, resgates, repasses e estornos", "status": "concluido" },
+        { "titulo": "Acompanhamento administrativo, alertas e conciliação", "status": "concluido" },
+        { "titulo": "Ambiente de demonstração disponível ao provedor", "status": "a_fazer" }
+      ]
+    },
+    {
+      "id": "painel-admin",
+      "titulo": "Painel administrativo",
+      "status": "a_fazer",
+      "resumo": "Interface para operar o clube no dia a dia.",
+      "itens": [
+        { "titulo": "Visão geral, campanhas e lojas", "status": "a_fazer" },
+        { "titulo": "Saldo, resgates e alertas", "status": "a_fazer" },
+        { "titulo": "Relatórios, auditoria e configurações", "status": "a_fazer" }
+      ]
+    },
+    {
+      "id": "pwa",
+      "titulo": "App do cliente (PWA)",
+      "status": "a_fazer",
+      "resumo": "Aplicação web do cliente para entrar, pegar cupons e pagar com desconto.",
+      "itens": [
+        { "titulo": "Acesso por CPF + código e entrada pelo app oficial", "status": "a_fazer" },
+        { "titulo": "Campanhas, cupons e lojas por QR", "status": "a_fazer" },
+        { "titulo": "Pix, histórico e estados de erro", "status": "a_fazer" }
+      ]
+    },
+    {
+      "id": "integracoes",
+      "titulo": "Integrações reais",
+      "status": "a_fazer",
+      "resumo": "Conexão real com os serviços do provedor, o app oficial e o Mercado Pago.",
+      "itens": [
+        { "titulo": "Dados dos clientes e elegibilidade", "status": "a_fazer" },
+        { "titulo": "Entrada pelo app oficial", "status": "a_fazer" },
+        { "titulo": "Envio de códigos por e-mail", "status": "a_fazer" },
+        { "titulo": "Pagamentos, repasses e estornos", "status": "a_fazer" }
+      ]
+    },
+    {
+      "id": "homologacao",
+      "titulo": "Homologação",
+      "status": "a_fazer",
+      "resumo": "Validação de ponta a ponta com o provedor e os serviços envolvidos.",
+      "itens": [
+        { "titulo": "Fluxo completo com dados e serviços reais", "status": "a_fazer" },
+        { "titulo": "Limites, falhas e conciliação", "status": "a_fazer" },
+        { "titulo": "Aceite do provedor", "status": "a_fazer" }
+      ]
+    },
+    {
+      "id": "publicacao",
+      "titulo": "Publicação e operação do MVP",
+      "status": "a_fazer",
+      "resumo": "Colocação do MVP em uso e acompanhamento da operação.",
+      "itens": [
+        { "titulo": "Publicação do app e do painel", "status": "a_fazer" },
+        { "titulo": "Início das campanhas com lojas parceiras", "status": "a_fazer" },
+        { "titulo": "Acompanhamento e suporte da operação", "status": "a_fazer" }
+      ]
+    }
+  ]
+}

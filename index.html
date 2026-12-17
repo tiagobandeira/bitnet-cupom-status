@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BitNet Cupom — Jornada até o MVP</title>
+  <meta name="description" content="Acompanhe o estado atual do projeto BitNet Cupom: o que já está pronto, a fase em andamento e o caminho até o MVP.">
+  <meta name="theme-color" content="#06140f">
+  <meta property="og:title" content="BitNet Cupom — Jornada até o MVP">
+  <meta property="og:description" content="O projeto em uma visão simples e atual: cliente, provedor, lojas parceiras e as etapas até o MVP.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="BitNet Cupom — início">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>BitNet Cupom</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Seções da página">
+        <a href="#modelo">O modelo</a>
+        <a href="#jornada">Jornada</a>
+        <a href="#pronto">O que já está pronto</a>
+        <a href="#dependencias">Dependências</a>
+      </nav>
+
+      <div class="nav-side">
+        <span class="nav-updated">Atualizado em <time id="nav-updated" datetime="2026-12-17">17/12/2026</time></span>
+        <button class="print-button" type="button" id="print-button">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M6 7.5V4h8v3.5M6 14.5H4V8.5h12v6h-2M6 11.5h8v4.5H6z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Imprimir</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="status-title">
+      <div class="hero-stage-number" id="hero-stage-number" aria-hidden="true">02</div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow--light">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Acompanhamento do projeto
+          </p>
+
+          <h1 id="status-title">Jornada até o <span class="title-accent">MVP</span></h1>
+
+          <p class="hero-lead">
+            Uma visão simples e atual do BitNet Cupom: o clube de descontos do provedor, em que o cliente paga menos, a loja recebe o valor cheio e o provedor cobre a diferença.
+          </p>
+
+          <p class="hero-meta">
+            Atualizado em <strong><time id="updated-date" datetime="2026-12-17">17 de dezembro de 2026</time></strong>
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button--primary" href="#jornada">
+              Ver a jornada
+              <svg class="button-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="button button--ghost" href="#pronto">O que já está pronto</a>
+          </div>
+        </div>
+
+        <aside class="status-panel" aria-label="Resumo do andamento do projeto">
+          <div class="status-panel-head">
+            <span class="panel-kicker">Situação atual</span>
+            <span class="status-chip status-chip--doing" id="current-status-chip">Em andamento</span>
+          </div>
+
+          <div class="status-panel-main">
+            <p class="panel-position" id="current-phase-position">Fase 02 de 07</p>
+            <h2 id="current-phase">Demo</h2>
+            <p id="current-summary">Regras do clube e operação financeira já funcionam em ambiente de demonstração, ainda sem as interfaces finais.</p>
+          </div>
+
+          <div class="panel-divider" aria-hidden="true"></div>
+
+          <div class="panel-progress">
+            <div class="progress-head">
+              <span>Fases concluídas</span>
+              <strong id="phase-count">1 de 7</strong>
+            </div>
+            <ol class="hero-rail" id="hero-rail" aria-label="Progresso das fases"></ol>
+            <ul class="legend legend--panel" aria-label="Resumo dos status">
+              <li><span class="legend-icon legend-icon--done" aria-hidden="true"></span><span id="legend-done-count">1 concluída</span></li>
+              <li><span class="legend-icon legend-icon--doing" aria-hidden="true"></span><span id="legend-doing-count">1 em andamento</span></li>
+              <li><span class="legend-icon legend-icon--todo" aria-hidden="true"></span><span id="legend-todo-count">5 a fazer</span></li>
+            </ul>
+          </div>
+
+          <div class="panel-next">
+            <span>Próxima etapa</span>
+            <strong id="next-phase">Painel administrativo</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section model-section" id="modelo" aria-labelledby="modelo-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">O modelo</p>
+            <h2 id="modelo-title">O cliente paga menos.<br>A loja recebe o valor cheio.</h2>
+          </div>
+          <p class="section-lead">O provedor cobre a diferença. O BitNet Cupom organiza essa troca com regras claras para campanhas, cupons e pagamentos.</p>
+        </div>
+
+        <div class="flow-grid" aria-label="Exemplo ilustrativo do funcionamento">
+          <article class="flow-card">
+            <div class="flow-card-top">
+              <span class="flow-number">01</span>
+              <span class="flow-role">Cliente</span>
+            </div>
+            <strong class="flow-value">R$ 80</strong>
+            <p>Paga o valor com desconto.</p>
+          </article>
+
+          <article class="flow-card flow-card--provider">
+            <div class="flow-card-top">
+              <span class="flow-number">02</span>
+              <span class="flow-role">Provedor</span>
+            </div>
+            <strong class="flow-value">R$ 20</strong>
+            <p>Cobre a diferença do benefício.</p>
+          </article>
+
+          <article class="flow-card">
+            <div class="flow-card-top">
+              <span class="flow-number">03</span>
+              <span class="flow-role">Loja parceira</span>
+            </div>
+            <strong class="flow-value">R$ 100</strong>
+            <p>Recebe o valor cheio por Pix.</p>
+          </article>
+        </div>
+
+        <div class="flow-notes">
+          <p class="flow-note">Exemplo ilustrativo: compra de R$ 100,00 com desconto de 20%.</p>
+          <ul class="rule-chips" aria-label="Regras do MVP">
+            <li>Um cupom por conta, por campanha</li>
+            <li>Desconto percentual com teto por compra</li>
+            <li>Distribuição por ordem de chegada</li>
+            <li>A loja não paga para participar</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="jornada" aria-labelledby="jornada-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">A jornada</p>
+            <h2 id="jornada-title">Da análise à operação</h2>
+          </div>
+          <div class="section-side">
+            <p class="section-lead">Sete etapas até o MVP. O andamento acompanha cada revisão do projeto.</p>
+            <div class="journey-meta">
+              <span class="journey-count" id="journey-count">1 concluída · 1 em andamento · 5 a fazer</span>
+              <ul class="legend legend--light" aria-label="Legenda de status">
+                <li><span class="legend-icon legend-icon--done" aria-hidden="true"></span>Concluída</li>
+                <li><span class="legend-icon legend-icon--doing" aria-hidden="true"></span>Em andamento</li>
+                <li><span class="legend-icon legend-icon--todo" aria-hidden="true"></span>A fazer</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <ol class="phase-list" id="phase-list" aria-label="Fases do projeto"></ol>
+        <noscript>
+          <p class="noscript">Ative o JavaScript para ver o detalhamento das fases e das entregas.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="section showcase-section" id="pronto" aria-labelledby="pronto-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow--light">O que já está pronto</p>
+            <h2 id="pronto-title">Uma base pronta para validar</h2>
+          </div>
+          <p class="section-lead">A análise está consolidada e a demonstração já cobre o fluxo do cliente, o controle financeiro e as rotinas administrativas. As interfaces finais e as integrações reais fazem parte das próximas etapas.</p>
+        </div>
+
+        <div class="showcase-grid">
+          <article class="showcase-card">
+            <p class="card-kicker">Análise</p>
+            <h3>Escopo e experiência definidos</h3>
+            <p>O problema, as regras, os fluxos e a experiência do clube estão documentados e prototipados.</p>
+            <div class="metric-grid">
+              <div class="metric"><strong>61</strong><span>requisitos funcionais</span></div>
+              <div class="metric"><strong>34</strong><span>regras de negócio</span></div>
+              <div class="metric"><strong>36</strong><span>telas prototipadas</span></div>
+            </div>
+          </article>
+
+          <article class="showcase-card showcase-card--demo">
+            <p class="card-kicker">Demonstração</p>
+            <h3>Fluxo completo em ambiente controlado</h3>
+            <p>As regras do clube já operam em uma versão de demonstração, com os serviços externos simulados.</p>
+            <ul class="check-list">
+              <li>Jornada do cliente, do acesso ao Pix</li>
+              <li>Saldo, depósitos, repasses e estornos</li>
+              <li>Rotinas administrativas, alertas e conciliação</li>
+            </ul>
+            <div class="demo-foot">
+              <strong>186</strong>
+              <span>cenários de teste na demonstração</span>
+            </div>
+            <p class="showcase-inline-note">Serviços externos ainda simulados.</p>
+          </article>
+        </div>
+
+        <div class="prototype-block">
+          <div class="prototype-head">
+            <div>
+              <p class="eyebrow eyebrow--light">Protótipos</p>
+              <h3>Cliente e painel já navegáveis</h3>
+            </div>
+            <p class="prototype-lead">Recortes dos protótipos, com dados ilustrativos e sem serviços reais.</p>
+          </div>
+
+          <div class="preview-grid">
+            <figure class="device-preview">
+              <div class="phone-frame">
+                <img src="assets/img/prototipo-cliente.png" width="780" height="1688" loading="lazy" alt="Tela do protótipo do cliente com a lista de cupons disponíveis.">
+              </div>
+              <figcaption>
+                <span>Cliente</span>
+                <p>18 telas mobile-first, do primeiro acesso ao histórico.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="browser-preview">
+              <div class="browser-frame">
+                <div class="browser-bar" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                  <small>Protótipo · Painel administrativo</small>
+                </div>
+                <img src="assets/img/prototipo-painel.png" width="1280" height="800" loading="lazy" alt="Tela do protótipo do painel administrativo com saldos, campanhas e resgates recentes.">
+              </div>
+              <figcaption>
+                <span>Painel administrativo</span>
+                <p>18 telas para acompanhar campanhas, lojas, saldo, resgates e relatórios.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <p class="showcase-disclaimer">A demonstração usa serviços externos simulados e os protótipos usam dados ilustrativos; nenhum pagamento real é processado.</p>
+      </div>
+    </section>
+
+    <section class="section dependencies-section" id="dependencias" aria-labelledby="dependencias-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Olhando à frente</p>
+            <h2 id="dependencias-title">O que depende de terceiros</h2>
+          </div>
+          <p class="section-lead">Algumas definições externas são necessárias para avançar nas integrações reais e na operação do MVP. Elas seguem em acompanhamento com os responsáveis.</p>
+        </div>
+
+        <div class="dependencies-grid">
+          <article class="dependency">
+            <span class="dependency-number" aria-hidden="true">01</span>
+            <h3>Mercado Pago</h3>
+            <p>Condições para receber, repassar e estornar, além de taxas, prazos e limites.</p>
+          </article>
+          <article class="dependency">
+            <span class="dependency-number" aria-hidden="true">02</span>
+            <h3>Provedor e app oficial</h3>
+            <p>Acesso aos dados dos clientes, entrada pelo app oficial e serviço de envio de códigos.</p>
+          </article>
+          <article class="dependency">
+            <span class="dependency-number" aria-hidden="true">03</span>
+            <h3>Operação</h3>
+            <p>Definição de quem opera o painel e dos limites diários por loja.</p>
+          </article>
+          <article class="dependency">
+            <span class="dependency-number" aria-hidden="true">04</span>
+            <h3>Jurídico e privacidade</h3>
+            <p>Regras da promoção, base legal e retenção de dados.</p>
+          </article>
+        </div>
+
+        <div class="pending-summary">
+          <strong>39</strong>
+          <div>
+            <span>pontos em aberto mapeados</span>
+            <small>sendo 12 de prioridade alta, com responsável definido</small>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>BitNet Cupom</span>
+        </a>
+        <p>Acompanhamento do projeto BitNet Cupom.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Seções no rodapé">
+        <a href="#modelo">O modelo</a>
+        <a href="#jornada">Jornada</a>
+        <a href="#pronto">O que já está pronto</a>
+        <a href="#dependencias">Dependências</a>
+      </nav>
+
+      <div class="footer-meta">
+        <span>Última atualização</span>
+        <strong><time id="footer-updated" datetime="2026-12-17">17 de dezembro de 2026</time></strong>
+        <a class="to-top" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>BitNet Cupom</span>
+      <span id="footer-title">Jornada até o MVP</span>
+    </div>
+  </footer>
+
+  <!-- Cópia de segurança usada somente quando o status.json não pode ser buscado.
+       Em produção, a página carrega o status.json em tempo real. -->
+  <script type="application/json" id="status-fallback">
+  {
+    "projeto": "BitNet Cupom",
+    "titulo": "Jornada até o MVP",
+    "atualizado_em": "2026-12-17",
+    "fases": [
+      {
+        "id": "analise",
+        "titulo": "Análise",
+        "status": "concluido",
+        "resumo": "Escopo, regras, fluxos e protótipos do MVP consolidados para validação.",
+        "itens": [
+          { "titulo": "Escopo, requisitos e regras de negócio", "status": "concluido" },
+          { "titulo": "Fluxos, modelagem e mapa de telas", "status": "concluido" },
+          { "titulo": "Protótipos do cliente e do painel administrativo", "status": "concluido" },
+          { "titulo": "Relatório e apresentação para o provedor", "status": "concluido" }
+        ]
+      },
+      {
+        "id": "demo",
+        "titulo": "Demo",
+        "status": "em_andamento",
+        "resumo": "Regras do clube e operação financeira já funcionam em ambiente de demonstração, ainda sem as interfaces finais.",
+        "itens": [
+          { "titulo": "Acesso do cliente, campanhas, cupons e lojas por QR", "status": "concluido" },
+          { "titulo": "Saldo, depósitos, resgates, repasses e estornos", "status": "concluido" },
+          { "titulo": "Acompanhamento administrativo, alertas e conciliação", "status": "concluido" },
+          { "titulo": "Ambiente de demonstração disponível ao provedor", "status": "a_fazer" }
+        ]
+      },
+      {
+        "id": "painel-admin",
+        "titulo": "Painel administrativo",
+        "status": "a_fazer",
+        "resumo": "Interface para operar o clube no dia a dia.",
+        "itens": [
+          { "titulo": "Visão geral, campanhas e lojas", "status": "a_fazer" },
+          { "titulo": "Saldo, resgates e alertas", "status": "a_fazer" },
+          { "titulo": "Relatórios, auditoria e configurações", "status": "a_fazer" }
+        ]
+      },
+      {
+        "id": "pwa",
+        "titulo": "App do cliente (PWA)",
+        "status": "a_fazer",
+        "resumo": "Aplicação web do cliente para entrar, pegar cupons e pagar com desconto.",
+        "itens": [
+          { "titulo": "Acesso por CPF + código e entrada pelo app oficial", "status": "a_fazer" },
+          { "titulo": "Campanhas, cupons e lojas por QR", "status": "a_fazer" },
+          { "titulo": "Pix, histórico e estados de erro", "status": "a_fazer" }
+        ]
+      },
+      {
+        "id": "integracoes",
+        "titulo": "Integrações reais",
+        "status": "a_fazer",
+        "resumo": "Conexão real com os serviços do provedor, o app oficial e o Mercado Pago.",
+        "itens": [
+          { "titulo": "Dados dos clientes e elegibilidade", "status": "a_fazer" },
+          { "titulo": "Entrada pelo app oficial", "status": "a_fazer" },
+          { "titulo": "Envio de códigos por e-mail", "status": "a_fazer" },
+          { "titulo": "Pagamentos, repasses e estornos", "status": "a_fazer" }
+        ]
+      },
+      {
+        "id": "homologacao",
+        "titulo": "Homologação",
+        "status": "a_fazer",
+        "resumo": "Validação de ponta a ponta com o provedor e os serviços envolvidos.",
+        "itens": [
+          { "titulo": "Fluxo completo com dados e serviços reais", "status": "a_fazer" },
+          { "titulo": "Limites, falhas e conciliação", "status": "a_fazer" },
+          { "titulo": "Aceite do provedor", "status": "a_fazer" }
+        ]
+      },
+      {
+        "id": "publicacao",
+        "titulo": "Publicação e operação do MVP",
+        "status": "a_fazer",
+        "resumo": "Colocação do MVP em uso e acompanhamento da operação.",
+        "itens": [
+          { "titulo": "Publicação do app e do painel", "status": "a_fazer" },
+          { "titulo": "Início das campanhas com lojas parceiras", "status": "a_fazer" },
+          { "titulo": "Acompanhamento e suporte da operação", "status": "a_fazer" }
+        ]
+      }
+    ]
+  }
+  </script>
+</body>
+</html>

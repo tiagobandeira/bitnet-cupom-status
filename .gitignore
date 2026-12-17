@@ -1,0 +1,15 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Editores
+.vscode/
+.idea/
+
+# Dependências e segredos locais
+node_modules/
+.env
+.env.*
+!.env.example
