@@ -1,7 +1,7 @@
 {
-  "projeto": "BitNet Cupom",
+  "projeto": "BITNet Cupom",
   "titulo": "Jornada até o MVP",
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-18",
   "fases": [
     {
       "id": "analise",
@@ -19,34 +19,14 @@
       "id": "demo",
       "titulo": "Demo",
       "status": "em_andamento",
-      "resumo": "Regras do clube e operação financeira já funcionam em ambiente de demonstração, ainda sem as interfaces finais.",
+      "resumo": "Backend e painel administrativo prontos; faltam o app do cliente e o ambiente de demonstração para o provedor testar.",
       "itens": [
-        { "titulo": "Acesso do cliente, campanhas, cupons e lojas por QR", "status": "concluido" },
-        { "titulo": "Saldo, depósitos, resgates, repasses e estornos", "status": "concluido" },
-        { "titulo": "Acompanhamento administrativo, alertas e conciliação", "status": "concluido" },
-        { "titulo": "Ambiente de demonstração disponível ao provedor", "status": "a_fazer" }
-      ]
-    },
-    {
-      "id": "painel-admin",
-      "titulo": "Painel administrativo",
-      "status": "a_fazer",
-      "resumo": "Interface para operar o clube no dia a dia.",
-      "itens": [
-        { "titulo": "Visão geral, campanhas e lojas", "status": "a_fazer" },
-        { "titulo": "Saldo, resgates e alertas", "status": "a_fazer" },
-        { "titulo": "Relatórios, auditoria e configurações", "status": "a_fazer" }
-      ]
-    },
-    {
-      "id": "pwa",
-      "titulo": "App do cliente (PWA)",
-      "status": "a_fazer",
-      "resumo": "Aplicação web do cliente para entrar, pegar cupons e pagar com desconto.",
-      "itens": [
-        { "titulo": "Acesso por CPF + código e entrada pelo app oficial", "status": "a_fazer" },
-        { "titulo": "Campanhas, cupons e lojas por QR", "status": "a_fazer" },
-        { "titulo": "Pix, histórico e estados de erro", "status": "a_fazer" }
+        { "titulo": "Base funcional: clube, saldo e operações financeiras com dados persistindo", "status": "concluido" },
+        { "titulo": "Painel administrativo: visão geral, campanhas e lojas", "status": "concluido" },
+        { "titulo": "Painel administrativo: saldo, resgates e alertas", "status": "concluido" },
+        { "titulo": "Painel administrativo: relatórios, auditoria e configurações", "status": "concluido" },
+        { "titulo": "App do cliente (PWA) funcional apontando para o ambiente de demonstração", "status": "a_fazer" },
+        { "titulo": "Ambiente de demonstração acessível ao provedor", "status": "a_fazer" }
       ]
     },
     {
@@ -62,6 +42,18 @@
       ]
     },
     {
+      "id": "deploy",
+      "titulo": "Deploy",
+      "status": "a_fazer",
+      "resumo": "Decisões e estrutura de hospedagem, ambientes, publicação e manutenção do MVP, incluindo o ambiente de homologação.",
+      "itens": [
+        { "titulo": "Hospedagem, domínio e decisão de infraestrutura", "status": "a_fazer" },
+        { "titulo": "Ambientes de desenvolvimento, homologação e produção", "status": "a_fazer" },
+        { "titulo": "Rotina de publicação e consistência entre serviços, painel e app", "status": "a_fazer" },
+        { "titulo": "Cópias de segurança, monitoramento e manutenção", "status": "a_fazer" }
+      ]
+    },
+    {
       "id": "homologacao",
       "titulo": "Homologação",
       "status": "a_fazer",
@@ -73,12 +65,12 @@
       ]
     },
     {
-      "id": "publicacao",
-      "titulo": "Publicação e operação do MVP",
+      "id": "lancamento",
+      "titulo": "Lançamento e operação do MVP",
       "status": "a_fazer",
-      "resumo": "Colocação do MVP em uso e acompanhamento da operação.",
+      "resumo": "Colocação do MVP em uso real e acompanhamento da operação.",
       "itens": [
-        { "titulo": "Publicação do app e do painel", "status": "a_fazer" },
+        { "titulo": "Liberação do MVP para uso real", "status": "a_fazer" },
         { "titulo": "Início das campanhas com lojas parceiras", "status": "a_fazer" },
         { "titulo": "Acompanhamento e suporte da operação", "status": "a_fazer" }
       ]

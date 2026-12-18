@@ -1,6 +1,6 @@
-# BitNet Cupom — acompanhamento do projeto
+# BITNet Cupom — acompanhamento do projeto
 
-Página estática de apresentação do estado atual do BitNet Cupom: o que já está pronto, a fase em andamento, o caminho até o MVP e os pontos que dependem de terceiros.
+Página estática de apresentação do estado atual do BITNet Cupom: o que já está pronto, a fase em andamento, o caminho até o MVP e os pontos que dependem de terceiros.
 
 ## Estrutura
 

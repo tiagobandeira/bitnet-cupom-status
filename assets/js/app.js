@@ -325,7 +325,7 @@
     try {
       data = validateStatus(raw);
     } catch (error) {
-      console.warn(`[BitNet Cupom] Não foi possível usar o status (${source}):`, error);
+      console.warn(`[BITNet Cupom] Não foi possível usar o status (${source}):`, error);
       return false;
     }
 
@@ -338,7 +338,7 @@
   try {
     fallbackData = JSON.parse(fallbackEl.textContent);
   } catch (error) {
-    console.warn('[BitNet Cupom] A cópia de segurança do status está inválida.', error);
+    console.warn('[BITNet Cupom] A cópia de segurança do status está inválida.', error);
   }
 
   if (fallbackData) {
@@ -360,7 +360,7 @@
     })
     .then((data) => applyStatus(data, 'live'))
     .catch((error) => {
-      console.warn('[BitNet Cupom] status.json não pôde ser carregado; a cópia embutida foi mantida.', error);
+      console.warn('[BITNet Cupom] status.json não pôde ser carregado; a cópia embutida foi mantida.', error);
     });
 
   const printButton = document.getElementById('print-button');
