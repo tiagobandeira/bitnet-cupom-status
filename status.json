@@ -1,7 +1,7 @@
 {
   "projeto": "BITNet Cupom",
   "titulo": "Jornada até o MVP",
-  "atualizado_em": "2026-12-18",
+  "atualizado_em": "2026-12-28",
   "fases": [
     {
       "id": "analise",
@@ -18,15 +18,27 @@
     {
       "id": "demo",
       "titulo": "Demo",
-      "status": "em_andamento",
-      "resumo": "Backend e painel administrativo prontos; faltam o app do cliente e o ambiente de demonstração para o provedor testar.",
+      "status": "concluido",
+      "resumo": "Aplicativo do cliente, painel e backend funcionando em ambiente controlado, com dados persistentes e serviços externos simulados.",
       "itens": [
         { "titulo": "Base funcional: clube, saldo e operações financeiras com dados persistindo", "status": "concluido" },
         { "titulo": "Painel administrativo: visão geral, campanhas e lojas", "status": "concluido" },
         { "titulo": "Painel administrativo: saldo, resgates e alertas", "status": "concluido" },
         { "titulo": "Painel administrativo: relatórios, auditoria e configurações", "status": "concluido" },
-        { "titulo": "App do cliente (PWA) funcional apontando para o ambiente de demonstração", "status": "a_fazer" },
-        { "titulo": "Ambiente de demonstração acessível ao provedor", "status": "a_fazer" }
+        { "titulo": "App do cliente (PWA) disponível no ambiente de demonstração", "status": "concluido" },
+        { "titulo": "Ambiente de demonstração disponível para o provedor", "status": "concluido" }
+      ]
+    },
+    {
+      "id": "deploy",
+      "titulo": "Deploy",
+      "status": "em_andamento",
+      "resumo": "Ambiente de homologação e publicação de versões funcionando; produção, cópias de segurança, monitoramento e manutenção ainda precisam ser concluídos.",
+      "itens": [
+        { "titulo": "Hospedagem, domínio e decisão de infraestrutura", "status": "em_andamento" },
+        { "titulo": "Ambientes de desenvolvimento, homologação e produção", "status": "em_andamento" },
+        { "titulo": "Rotina de publicação e consistência entre serviços, painel e app", "status": "em_andamento" },
+        { "titulo": "Cópias de segurança, monitoramento e manutenção", "status": "em_andamento" }
       ]
     },
     {
@@ -42,22 +54,10 @@
       ]
     },
     {
-      "id": "deploy",
-      "titulo": "Deploy",
-      "status": "a_fazer",
-      "resumo": "Decisões e estrutura de hospedagem, ambientes, publicação e manutenção do MVP, incluindo o ambiente de homologação.",
-      "itens": [
-        { "titulo": "Hospedagem, domínio e decisão de infraestrutura", "status": "a_fazer" },
-        { "titulo": "Ambientes de desenvolvimento, homologação e produção", "status": "a_fazer" },
-        { "titulo": "Rotina de publicação e consistência entre serviços, painel e app", "status": "a_fazer" },
-        { "titulo": "Cópias de segurança, monitoramento e manutenção", "status": "a_fazer" }
-      ]
-    },
-    {
       "id": "homologacao",
       "titulo": "Homologação",
       "status": "a_fazer",
-      "resumo": "Validação de ponta a ponta com o provedor e os serviços envolvidos.",
+      "resumo": "Validação de ponta a ponta com os serviços reais e aceite do provedor.",
       "itens": [
         { "titulo": "Fluxo completo com dados e serviços reais", "status": "a_fazer" },
         { "titulo": "Limites, falhas e conciliação", "status": "a_fazer" },

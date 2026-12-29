@@ -16,8 +16,8 @@ Você é responsável por manter o `status.json` que alimenta a apresentação p
 ## Fases macro — fixas, nesta ordem
 1. `analise` — "Análise"
 2. `demo` — "Demo"
-3. `integracoes` — "Integrações reais"
-4. `deploy` — "Deploy"
+3. `deploy` — "Deploy"
+4. `integracoes` — "Integrações reais"
 5. `homologacao` — "Homologação"
 6. `lancamento` — "Lançamento e operação do MVP"
 
